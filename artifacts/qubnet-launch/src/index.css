@@ -1,0 +1,60 @@
+@import 'tailwindcss';
+
+@theme inline {
+  --color-primary: var(--slide-primary);
+  --color-accent: var(--slide-accent);
+  --color-bg: var(--slide-bg);
+  --color-text: var(--slide-text);
+  --color-muted: var(--slide-muted);
+  --font-display: var(--font-display-family);
+  --font-body: var(--font-body-family);
+  --font-mono: var(--font-mono-family);
+  --color-line: var(--slide-line);
+}
+
+:root {
+  /* Orange marks exposure and limits; teal marks verification evidence */
+  --slide-primary: #ff4a1c;
+  --slide-accent: #1e7380;
+  --slide-bg: #f6f5f0;
+  --slide-text: #111827;
+  --slide-muted: #555c69;
+  --slide-line: #dad9d2;
+  --font-display-family: 'IBM Plex Sans Condensed', sans-serif;
+  --font-body-family: 'IBM Plex Sans', sans-serif;
+  --font-mono-family: 'JetBrains Mono', monospace;
+  color-scheme: light;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  background: var(--slide-bg);
+  color: var(--slide-text);
+}
+
+.slide {
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.slide-viewer {
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.grid-paper {
+  background-color: var(--slide-bg);
+  background-image:
+    linear-gradient(rgb(218 217 210 / 0.5) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(218 217 210 / 0.5) 1px, transparent 1px);
+  background-size: 2.5vw 2.5vw;
+}

@@ -1,0 +1,98 @@
+[
+  {
+    "id": "42f03684-6622-4c77-b73f-1afcd922778e",
+    "position": 1,
+    "filepath": "src/pages/slides/Cover.tsx",
+    "title": "Qubnet",
+    "description": "Product name, purpose and the live address-entry panel",
+    "speakerNotes": ""
+  },
+  {
+    "id": "c2d09942-299e-43b8-9ac9-255f27f3adac",
+    "position": 2,
+    "filepath": "src/pages/slides/Exposure.tsx",
+    "title": "Your key is not your whole exposure",
+    "description": "Why a wallet key is only one part of its exposure",
+    "speakerNotes": ""
+  },
+  {
+    "id": "548d022f-cf8f-4e66-98c6-e96eda3f1b41",
+    "position": 3,
+    "filepath": "src/pages/slides/WalletScan.tsx",
+    "title": "1. Wallet scan: which keys are classical?",
+    "description": "On-curve and off-curve addresses, wallet data and checks",
+    "speakerNotes": ""
+  },
+  {
+    "id": "f55916f4-9048-45f0-8b4e-a491cae1562b",
+    "position": 4,
+    "filepath": "src/pages/slides/RiskScore.tsx",
+    "title": "2. Risk label and score",
+    "description": "How the label and score are calculated",
+    "speakerNotes": ""
+  },
+  {
+    "id": "dbf9424e-2510-4f46-bd7e-d424aadea8a2",
+    "position": 5,
+    "filepath": "src/pages/slides/Programs.tsx",
+    "title": "3. Programs and upgrade authorities",
+    "description": "Upgradeable programs and who can change them",
+    "speakerNotes": ""
+  },
+  {
+    "id": "b50cf2e9-718c-4bde-a7b1-680e63092709",
+    "position": 6,
+    "filepath": "src/pages/slides/TokenAuthorities.tsx",
+    "title": "4. Token, stake and nonce authorities",
+    "description": "Token, stake and nonce authority coverage and checks",
+    "speakerNotes": ""
+  },
+  {
+    "id": "c6e5f4f3-b098-45c3-8358-69e1170cef90",
+    "position": 7,
+    "filepath": "src/pages/slides/AuthorityMap.tsx",
+    "title": "5. Program authority map",
+    "description": "Marinade and Drift program authority examples",
+    "speakerNotes": ""
+  },
+  {
+    "id": "4f4a985c-210f-4f9d-8206-3f2dc8445eb3",
+    "position": 8,
+    "filepath": "src/pages/slides/AuthorityWatch.tsx",
+    "title": "6. Multisigs and Authority Watch",
+    "description": "Multisig details and authority change checks",
+    "speakerNotes": ""
+  },
+  {
+    "id": "e5a1a637-8ab4-43fa-9791-c9d4bca98022",
+    "position": 9,
+    "filepath": "src/pages/slides/SignatureFit.tsx",
+    "title": "7. Will post-quantum signatures fit?",
+    "description": "Transaction size limits drawn to scale",
+    "speakerNotes": ""
+  },
+  {
+    "id": "d8436f74-ca30-4ca2-96a5-bdf79a5ed244",
+    "position": 10,
+    "filepath": "src/pages/slides/BeyondKeys.tsx",
+    "title": "8. Beyond keys: BN254 and registry safety",
+    "description": "BN254 detection and the registry warning",
+    "speakerNotes": ""
+  },
+  {
+    "id": "98896a71-30bc-4d0d-8480-d3577398da11",
+    "position": 11,
+    "filepath": "src/pages/slides/ReportsLabs.tsx",
+    "title": "9. Reports, privacy and labs",
+    "description": "Report redaction, log handling and Signing Studio",
+    "speakerNotes": ""
+  },
+  {
+    "id": "bc471279-a1c7-4b69-8ad5-7ce14d6f1e9e",
+    "position": 12,
+    "filepath": "src/pages/slides/Verified.tsx",
+    "title": "What we verified, and what we did not",
+    "description": "Test results, limits and where to try Qubnet",
+    "speakerNotes": ""
+  }
+]

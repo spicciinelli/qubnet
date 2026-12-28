@@ -1,0 +1,28 @@
+kind = "slides"
+previewPath = "/qubnet-launch/"
+title = "Qubnet — Launch Walkthrough"
+description = "A 12-slide launch presentation that explains each core feature of Qubnet, the post-quantum exposure instrument for Solana, and how it was verified, for a technical audience."
+version = "1.0.0"
+id = "artifacts/qubnet-launch"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/qubnet-launch/" ]
+localPort = 24272
+
+[services.development]
+run = "pnpm --filter @workspace/qubnet-launch run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/qubnet-launch", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/qubnet-launch/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "24272"
+BASE_PATH = "/qubnet-launch/"
