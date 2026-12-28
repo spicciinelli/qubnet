@@ -1,5 +1,7 @@
 # Qubnet
 
+**CA:** `AHTEnoCNGQ31EKSt8ZaGx41g4bnr4ve4qYJkSweSpump`
+
 A SHRINCSnet-style quantum-exposure toolkit for Solana, Bitcoin and Ethereum.
 (`qubnet` is the Python package; Qubnet is the project.) It borrows SHRINCSnet's
 theme — a test network for post-quantum signatures, with a hybrid account that
